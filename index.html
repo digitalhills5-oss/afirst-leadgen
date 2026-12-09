@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1ec">
+  <meta name="description" content="А‑Первый — клубный коттеджный посёлок в деревне Поповка Дмитровского округа, в 45 км от МКАД.">
+  <title>А‑Первый — клубный коттеджный посёлок</title>
+  <link rel="icon" href="assets/imgGroup2.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.19.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="assets/animista.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.19.0/dist/maplibre-gl.js" defer></script>
+  <script src="assets/infrastructure-points.js" defer></script>
+  <script src="location-map.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-background" aria-hidden="true"><img src="assets/hero-forest.webp" alt=""></div>
+      <div class="hero-inner">
+        <div class="hero-visual">
+          <picture>
+            <source media="(max-width: 800px)" srcset="assets/img12782.png" width="1920" height="1440">
+            <img src="assets/hero-house.webp" width="3554" height="1678" alt="Дом посёлка А‑Первый среди леса" fetchpriority="high">
+          </picture>
+          <div class="hero-shade" aria-hidden="true"></div>
+        </div>
+        <header class="hero-header">
+          <a class="hero-logo" href="#top" aria-label="А‑Первый — наверх"><img src="assets/hero-logo.png" width="254" height="252" alt="А‑Первый"></a>
+          <button type="button" class="hero-private" data-contact="Записаться на просмотр">Записаться на просмотр</button>
+        </header>
+        <p class="hero-kicker"><span aria-hidden="true">—</span><span>Клубный коттеджный посёлок бизнес-класса</span></p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-title-first">Ваш дом</span>
+          <span class="hero-title-accent">в подмосковье</span>
+          <span class="hero-title-second">окружен вековым лесом</span>
+        </h1>
+        <button type="button" class="hero-download" data-contact="Получить презентацию с планировкой">
+          <img src="assets/hero-arrow.png" width="52" height="51" alt="">
+          <span>Скачать<br>презентацию</span>
+        </button>
+        <aside class="hero-note">Дома с <strong>ремонтом</strong> и участком в закрытом поселке с инфраструктурой для спорта и отдыха</aside>
+        <p class="hero-release">Старт продаж 2-й очереди</p>
+        <div class="hero-tour">
+          <p>Обзор поселка<br>за <strong>5 мин</strong></p>
+          <button type="button" class="hero-tour-button" aria-label="Смотреть обзор посёлка за 5 минут"><img src="assets/hero-video.png" width="306" height="306" alt=""></button>
+        </div>
+        <div class="hero-mobile-cta">
+        <button type="button" class="hero-mobile-cta-presentation" data-contact="Получить презентацию с планировкой">
+          <span>Получить презентацию</span>
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="hero-mobile-cta-house" data-contact="Подобрать дом">
+          <span>Подобрать дом</span>
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+    </div>
+        <ul class="hero-stats" aria-label="Основные характеристики посёлка">
+          <li><p class="hero-stat-value">45 <span>км</span></p><p class="hero-stat-label">от МКАД</p></li>
+          <li><p class="hero-stat-value">105-205 <span>м²</span></p><p class="hero-stat-label">Площадь резиденций</p></li>
+          <li><p class="hero-stat-value">6-11 <span>соток</span></p><p class="hero-stat-label">Собственный участок</p></li>
+          <li><p class="hero-stat-value">12.5 <span>га</span></p><p class="hero-stat-label">Площадь поселка</p></li>
+          <li><p class="hero-stat-value"><span class="hero-stat-prefix">от</span>17,9 <span>млн. руб</span></p><p class="hero-stat-label">Благоустроенный дом</p></li>
+          <li class="hero-stat-promo"><aside class="hero-discount">
+          <p><strong>Скидка 300 000 рублей</strong> на предчистовой и готовый ремонт для стандартных участков</p>
+        </aside></li>
+          <li class="hero-stat-promo hero-stat-gift"><aside class="hero-gift" aria-label="Акция: сотка земли в подарок">
+          <p class="hero-gift-benefit">Выгода до 1 200 000 рублей</p>
+          <p class="hero-gift-title">Сотка земли в подарок!*</p>
+          <p class="hero-gift-date">до 31 декабря 2026</p>
+          <img class="hero-gift-ribbon" src="assets/gift-ribbon.png" alt="" width="176" height="176">
+        </aside></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="maps" aria-label="Карта посёлка">
+      <div class="map-tabs" role="tablist" aria-label="Вид карты">
+        <button type="button" id="location-tab" role="tab" aria-selected="true" aria-controls="location-map">Локация</button>
+        <button type="button" id="infrastructure-tab" role="tab" aria-selected="false" aria-controls="infrastructure-map" tabindex="-1">Инфраструктура</button>
+        <button type="button" id="masterplan-tab" role="tab" aria-selected="false" aria-controls="masterplan-map" tabindex="-1">Генплан</button>
+      </div>
+      <aside class="map-details" aria-live="polite" aria-label="Информация о карте">
+        <div class="map-details-panel" data-map-details="location">
+          <p class="location-description">Посёлок занимает <strong>12,5 га</strong> в деревне <strong>“Поповка”</strong> Дмитровского округа</p>
+          <ul class="location-metrics" aria-label="Расстояния и время в пути">
+            <li class="location-metric">
+              <img class="location-metric-icon" src="assets/location-car.svg" alt="" aria-hidden="true">
+              <span class="location-metric-text"><span class="location-metric-value">45 км</span><span class="location-metric-label">от МКАД</span></span>
+            </li>
+            <li class="location-metric">
+              <img class="location-metric-icon" src="assets/location-car.svg" alt="" aria-hidden="true">
+              <span class="location-metric-text"><span class="location-metric-value">36 км</span><span class="location-metric-label">по Дмитровскому шоссе</span></span>
+            </li>
+            <li class="location-metric">
+              <img class="location-metric-icon" src="assets/location-clock.svg" alt="" aria-hidden="true">
+              <span class="location-metric-text"><span class="location-metric-value">35 <small>мин</small></span><span class="location-metric-label">до Зеленограда</span></span>
+            </li>
+            <li class="location-metric">
+              <img class="location-metric-icon" src="assets/location-clock.svg" alt="" aria-hidden="true">
+              <span class="location-metric-text"><span class="location-metric-value">25 <small>мин</small></span><span class="location-metric-label">до Солнечногорска</span></span>
+            </li>
+          </ul>
+          <h2 class="location-routes-title">Маршруты</h2>
+          <ul class="route-list">
+            <li><img src="assets/location-route.svg" alt="" aria-hidden="true"><span>Платная МСД</span></li>
+            <li><img src="assets/location-route.svg" alt="" aria-hidden="true"><span>Рогачевское шоссе</span></li>
+            <li><img src="assets/location-route.svg" alt="" aria-hidden="true"><span>Дмитровское шоссе</span></li>
+          </ul>
+        </div>
+        <div class="map-details-panel" data-map-details="infrastructure" hidden>
+          <h2 class="visually-hidden">Инфраструктура рядом</h2>
+          <div class="infrastructure-sticky">
+            <div class="infrastructure-filters" role="group" aria-label="Фильтр объектов инфраструктуры">
+              <button type="button" data-infra-filter="all" aria-pressed="true">Вся</button>
+              <button type="button" data-infra-filter="leisure" aria-pressed="false">Природа и досуг</button>
+              <button type="button" data-infra-filter="social" aria-pressed="false">Соц. сфера</button>
+              <button type="button" data-infra-filter="nearest" aria-pressed="false">Ближе всего</button>
+            </div>
+          </div>
+          <ul class="infrastructure-list" aria-label="Объекты инфраструктуры"></ul>
+        </div>
+        <div class="map-details-panel" data-map-details="masterplan" hidden>
+          <h2 class="visually-hidden">На территории</h2><ul class="plan-legend"></ul>
+        </div>
+      </aside>
+      <div class="map-panel" id="location-map" role="tabpanel" aria-labelledby="location-tab">
+        <div class="map-scene">
+          <div class="location-map-widget" id="location-map-widget" role="group" aria-label="Расположение посёлка А‑Первый на карте"></div>
+          <a class="location-map-link" href="https://www.openstreetmap.org/?mlat=56.150459&amp;mlon=37.298805#map=12/56.150459/37.298805">Открыть карту</a>
+        </div>
+      </div>
+      <div class="map-panel" id="infrastructure-map" role="tabpanel" aria-labelledby="infrastructure-tab" hidden>
+        <div class="map-scene">
+          <div class="location-map-widget" id="infrastructure-map-widget" role="group" aria-label="Инфраструктура рядом с посёлком"></div>
+          <a class="location-map-link" href="https://a-perviy.ru/">Посмотреть инфраструктуру</a>
+        </div>
+      </div>
+      <div class="map-panel" id="masterplan-map" role="tabpanel" aria-labelledby="masterplan-tab" hidden>
+        <div class="map-scene">
+          <div class="masterplan-scroll">
+            <div class="map-masterplan">
+              <img class="plan-image" src="assets/map-masterplan.jpg" alt="Генплан посёлка А‑Первый" draggable="false">
+              <button type="button" class="plan-pin" style="--x: 96.42%; --y: 51.10%" data-plan-point="basketball" aria-label="Баскетбольная площадка" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-1.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 93.78%; --y: 37.29%" data-plan-point="security" aria-label="Контроль доступа" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-2.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 91.40%; --y: 43.46%" data-plan-point="playground" aria-label="Детская площадка" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-3.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 91.97%; --y: 53.13%" data-plan-point="tennis" aria-label="Теннисный корт" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-4.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 87.31%; --y: 35.36%" data-plan-point="entry" aria-label="Въезд в посёлок" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-5.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 49.74%; --y: 24.03%" data-plan-point="yoga" aria-label="Площадка для йоги" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-6.svg" alt="" draggable="false"></button>
+              <button type="button" class="plan-pin" style="--x: 43.83%; --y: 32.04%" data-plan-point="spa" aria-label="SPA-комплекс с баней" aria-controls="plan-popup" aria-expanded="false"><img src="assets/map-pin-7.svg" alt="" draggable="false"></button>
+            </div>
+          </div>
+          <aside class="plan-popup" id="plan-popup" aria-labelledby="plan-popup-title" hidden>
+            <img class="plan-popup-image" alt="" width="224" height="126">
+            <div class="plan-popup-copy">
+              <h3 id="plan-popup-title"></h3>
+              <p></p>
+            </div>
+            <button type="button" class="plan-popup-close" aria-label="Закрыть карточку">×</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="houses" aria-labelledby="houses-title">
+      <h2 id="houses-title" data-scroll-reveal>
+        <span class="houses-title-word houses-title-accent"><span class="houses-title-base">Свободные</span><span class="houses-title-effect tracking-in-expand" aria-hidden="true">Свободные</span></span>
+        <span class="houses-title-word"><span class="houses-title-base">дома</span><span class="houses-title-effect tracking-in-contract" aria-hidden="true">дома</span></span>
+      </h2>
+      <div class="carousel" aria-label="Свободные дома">
+        <div class="house-track" id="house-track"></div>
+        <button type="button" class="house-nav house-prev" aria-label="Предыдущий дом" aria-controls="house-track" hidden><img src="assets/imgIcon.svg" alt=""></button>
+        <button type="button" class="house-nav house-next" aria-label="Следующий дом" aria-controls="house-track"><img src="assets/imgIcon.svg" alt=""></button>
+        <p class="visually-hidden" id="house-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer-inner">
+      <img class="footer-logo" src="assets/imgGroup6.svg" alt="А‑Первый">
+      <div class="footer-company">
+        <p class="company-registration">ООО «АНФИНЕЛ»,<br>ОГРН 1257700147132</p>
+        <p class="legal">Политика конфиденциальности<br>Согласие на обработку персональных данных</p>
+      </div>
+      <div class="footer-contact">
+        <h2>Контакты</h2>
+        <a class="footer-phone" href="tel:+79647272848">+7 (964) 727-28-48</a>
+        <div class="socials">
+          <a href="https://wa.me/79647272848" aria-label="WhatsApp"><img src="assets/imgSocials.svg" alt=""></a>
+          <a href="https://t.me/+79647272848" aria-label="Telegram"><img src="assets/imgSocials1.svg" alt=""></a>
+          <img src="assets/imgSocials2.svg" alt="" class="social-placeholder">
+        </div>
+      </div>
+      <address class="footer-address">
+        <p>Московская область, Дмитровский городской округ, д. Поповка</p>
+      </address>
+    </div>
+  </footer>
+
+  <dialog class="video-dialog" aria-label="Обзор посёлка">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть видео">×</button></form>
+    <video controls playsinline preload="none" src="assets/promo.mp4"></video>
+  </dialog>
+
+  <dialog class="contact-dialog" aria-labelledby="contact-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="contact-title"></h2>
+    <p class="contact-house" hidden></p>
+    <div class="contact-call">
+      <p>Позвоните, чтобы договориться об удобном времени.</p>
+      <a class="contact-phone" href="tel:+79647272848">+7 (964) 727-28-48</a>
+    </div>
+    <form class="booking-form" novalidate hidden>
+      <div class="booking-field">
+        <label for="booking-name">Имя</label>
+        <input id="booking-name" name="name" autocomplete="name" required maxlength="80" aria-describedby="booking-name-error">
+        <p id="booking-name-error" class="booking-error" aria-live="polite"></p>
+      </div>
+      <div class="booking-field">
+        <label for="booking-phone">Телефон</label>
+        <input id="booking-phone" name="phone" type="tel" autocomplete="tel" required maxlength="32" aria-describedby="booking-phone-error" placeholder="+7 (___) ___-__-__">
+        <p id="booking-phone-error" class="booking-error" aria-live="polite"></p>
+      </div>
+      <div class="booking-field booking-date" hidden>
+        <label for="booking-date">Дата просмотра</label>
+        <input id="booking-date" name="date" type="date" aria-describedby="booking-date-error">
+        <p id="booking-date-error" class="booking-error" aria-live="polite"></p>
+      </div>
+      <div class="booking-field booking-time" hidden>
+        <label for="booking-time">Время просмотра</label>
+        <input id="booking-time" name="time" type="time" min="09:00" max="20:00" step="1800" aria-describedby="booking-time-error">
+        <p id="booking-time-error" class="booking-error" aria-live="polite"></p>
+      </div>
+      <div class="booking-consent">
+        <input id="booking-consent" name="consent" type="checkbox" required aria-describedby="booking-consent-error">
+        <label for="booking-consent">Я соглашаюсь с <a href="/privacy.html" target="_blank" rel="noopener noreferrer">условиями обработки персональных данных</a></label>
+        <p id="booking-consent-error" class="booking-error" aria-live="polite"></p>
+      </div>
+      <button type="submit" class="booking-submit">Отправить сообщение</button>
+      <a class="booking-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Открыть в WhatsApp</a>
+    </form>
+  </dialog>
+</body>
+</html>
