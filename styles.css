@@ -195,7 +195,8 @@ button:active { filter: brightness(.92); }
   font-size: max(12px, calc(16 * var(--u)));
   font-weight: 700;
   line-height: 1.3;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .hero-kicker {
   position: absolute;
@@ -766,6 +767,21 @@ p.hero-gift-date { margin-top: calc(4 * var(--u)); font-size: calc(18 * var(--u)
 .stat-value { display: flex; align-items: baseline; gap: 4px; line-height: 1.05; }
 .stat b { font-size: 32px; color: var(--tree); }
 .house-features { padding-left: 15px; margin: 0 0 18px; font-size: 14px; }
+.house-sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 2px 0 16px;
+  padding: 9px 16px;
+  border: 1px dashed #b9c0ba;
+  border-radius: 14px 0 14px 0;
+  background: #f4f2ec;
+  color: var(--tree);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.house-sticker::before { content: ""; width: 18px; height: 18px; flex: 0 0 18px; background: url("assets/imgGroup2.svg") center / contain no-repeat; }
 .house-features li + li { margin-top: 5px; }
 .house-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; margin-top: auto; }
 .house-meta { color: var(--muted); }
@@ -784,7 +800,7 @@ p.hero-gift-date { margin-top: calc(4 * var(--u)); font-size: calc(18 * var(--u)
 }
 .visit-presentation > img { width: 50px; height: auto; }
 .house-bottom .visit-presentation span { font-weight: 600; text-transform: uppercase; letter-spacing: .01em; }
-.house-meta dd { margin-top: 3px; font: 20px/1.2 var(--display); letter-spacing: -1.264px; white-space: nowrap; }
+.house-meta dd { margin-top: 3px; font: 35px/1.2 var(--display); letter-spacing: -1.264px; white-space: nowrap; }
 .house-meta dd span { font-family: Wix, Arial, sans-serif; letter-spacing: 0; }
 .house-price { margin: 0 0 14px; }
 .house-price p { margin: 0; }
@@ -955,6 +971,8 @@ body:has(dialog[open]) { overflow: hidden; }
   #masterplan-map .masterplan-scroll { overflow: visible; }
   #masterplan-map .map-masterplan { height: 100%; }
   #masterplan-map .plan-image { width: 100%; height: 100%; object-fit: cover; }
+  .plan-pin { width: 20px; height: 20px; }
+  .plan-pin[aria-expanded="true"] { outline-offset: -3px; }
   .map-details { position: relative; inset: auto; order: 2; width: 100%; max-height: none; padding: 18px 16px 76px; overflow: visible; }
   .map-details-panel h2 { margin-bottom: 12px; font-size: 28px; }
   .map-details-panel[data-map-details="infrastructure"] { max-height: none; }

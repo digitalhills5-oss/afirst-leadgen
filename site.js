@@ -44,6 +44,7 @@ const houses = [
   {
     model: 160,
     photos: [150, 151, 152],
+    terrace: true,
     rooms: [2, 4, 3],
     oldPrice: '21 000 000',
     price: '19 900 000',
@@ -60,6 +61,7 @@ const houses = [
   {
     model: 180,
     photos: [180, 181, 182],
+    terrace: true,
     rooms: [2, 3, 3],
     oldPrice: '24 100 000',
     price: '23 900 000',
@@ -89,7 +91,7 @@ const featureIcons = [
 ];
 
 function renderHouse(house, preview = false) {
-  const { model, photos, rooms: [floors, bedrooms, bathrooms], features } = house;
+  const { model, photos, rooms: [floors, bedrooms, bathrooms], features, terrace } = house;
   const stats = [
     [floors, floors === 1 ? 'этаж' : 'этажа'],
     [bedrooms, 'спальни'],
@@ -104,7 +106,7 @@ function renderHouse(house, preview = false) {
         <div class="house-photos" role="group" aria-label="Фотографии дома ${model}">
         ${photos.map((photo, index) => `
           <div class="house-photo">
-            <img src="assets/imgImage${photo}.png" alt="${photoViews[index]}" ${model <= 133 ? '' : 'loading="lazy"'} decoding="async">
+            <img src="assets/imgImage${photo}.${photo >= 133 && photo <= 135 ? 'webp' : 'png'}" alt="${photoViews[index]}" ${model <= 133 ? '' : 'loading="lazy"'} decoding="async">
             <button type="button" ${contact} aria-label="${viewing} дома ${model}. ${photoViews[index]}"></button>
           </div>`).join('')}
         </div>
@@ -123,6 +125,7 @@ function renderHouse(house, preview = false) {
         <ul class="house-features">
           ${features.map(feature => `<li>${feature}</li>`).join('')}
         </ul>
+        ${terrace ? '<p class="house-sticker">Дополнительная терраса</p>' : ''}
         <div class="house-bottom">
           <dl class="house-meta"><dt>Площадь</dt><dd>${model} <span>кв.м</span></dd></dl>
           <button type="button" class="visit visit-presentation" data-contact="${presentation}" data-house="Дом ${model}"><img src="assets/book.svg" alt="" width="46" height="36"><span>Скачать презентацию</span></button>
